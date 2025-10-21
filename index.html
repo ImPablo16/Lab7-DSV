@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feria Académica 2025 - Universidad Tecnológica</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <h1>Feria Académica 2025</h1>
+                        <p>Universidad Tecnológica</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="programas.html"><i class="fas fa-book"></i> Programas</a></li>
+                <li><a href="horarios.html"><i class="fas fa-clock"></i> Horarios</a></li>
+                <li><a href="registro.html"><i class="fas fa-user-plus"></i> Registro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Descubre tu Futuro Académico</h2>
+                <p>Conoce todas las carreras que tenemos para ofrecerte en la Feria Académica 2025</p>
+                <div class="hero-buttons">
+                    <a href="registro.html" class="btn btn-primary">Regístrate Ahora</a>
+                    <a href="programas.html" class="btn btn-secondary">Explora Carreras</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-university"></i>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <i class="fas fa-calendar-alt"></i>
+                <h3>Fechas</h3>
+                <p>25 al 27 de Octubre, 2025</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Ubicación</h3>
+                <p>Campus Central UTP</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-clock"></i>
+                <h3>Horario</h3>
+                <p>9:00 AM - 6:00 PM</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-users"></i>
+                <h3>Participantes</h3>
+                <p>+50 Carreras Disponibles</p>
+            </div>
+        </section>
+
+        <section class="highlights">
+            <h2>Lo Más Destacado</h2>
+            <div class="highlight-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Tecnología e Innovación</h3>
+                    <p>Descubre las carreras del futuro en el área de tecnología e innovación.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Ciencias de la Salud</h3>
+                    <p>Explora las oportunidades en medicina, enfermería y áreas afines.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Negocios y Economía</h3>
+                    <p>Carreras enfocadas en el desarrollo empresarial y económico.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="countdown">
+            <h2>La Feria Comienza en:</h2>
+            <div class="countdown-timer">
+                <div class="countdown-item">
+                    <span id="days">00</span>
+                    <p>Días</p>
+                </div>
+                <div class="countdown-item">
+                    <span id="hours">00</span>
+                    <p>Horas</p>
+                </div>
+                <div class="countdown-item">
+                    <span id="minutes">00</span>
+                    <p>Minutos</p>
+                </div>
+                <div class="countdown-item">
+                    <span id="seconds">00</span>
+                    <p>Segundos</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Feria Académica 2025</h3>
+                    <p>Descubre tu futuro académico y profesional con nosotros.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-envelope"></i> feria2025@utp.edu</p>
+                    <p><i class="fas fa-phone"></i> +123 456 7890</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Síguenos</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Universidad Tecnológica - Feria Académica</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Contador regresivo
+        const countDownDate = new Date("Oct 25, 2025 09:00:00").getTime();
+        
+        const countdownFunction = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = countDownDate - now;
+            
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            document.getElementById("days").innerText = days.toString().padStart(2, '0');
+            document.getElementById("hours").innerText = hours.toString().padStart(2, '0');
+            document.getElementById("minutes").innerText = minutes.toString().padStart(2, '0');
+            document.getElementById("seconds").innerText = seconds.toString().padStart(2, '0');
+            
+            if (distance < 0) {
+                clearInterval(countdownFunction);
+                document.getElementById("countdown").innerHTML = "¡La feria ha comenzado!";
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
